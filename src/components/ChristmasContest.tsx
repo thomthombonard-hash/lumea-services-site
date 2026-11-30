@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import {
   CHRISTMAS_CONTEST,
@@ -84,10 +85,11 @@ function ChristmasDecor() {
 }
 
 export function ChristmasContestTeaser() {
+  const pathname = usePathname();
   const phase = useContestPhase();
-  // L'encart de l'accueil s'efface à la clôture ; la page et le PDF restent
-  // accessibles pour les gagnants jusqu'à la réalisation de leurs lots.
-  if (phase === "closed") return null;
+  // Le bandeau est inutile sur la page du concours, quel que soit l’écran.
+  // Il s’efface partout à la clôture ; la page et le PDF restent accessibles.
+  if (pathname === CHRISTMAS_CONTEST.pagePath || phase === "closed") return null;
 
   return (
     <aside aria-label="Concours de Noël Luméa Services" className="border-b border-[#bf934b] bg-gradient-to-r from-[#143b30] via-[#1e4a37] to-[#143b30] text-white">
