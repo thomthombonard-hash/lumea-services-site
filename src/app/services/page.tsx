@@ -6,7 +6,7 @@ import { pageMetadata } from "@/lib/siteSeo";
 export const metadata = pageMetadata(
   "/services",
   "Services à domicile pour particuliers | Luméa Services",
-  "Ménage, vitres, grand nettoyage et assistance à domicile pour les particuliers à La Flèche et environ 20 km autour. Découvrez nos services et demandez un devis.",
+  "Ménage, vitres, grand nettoyage et assistance à domicile à La Flèche, dans un rayon de 20 km et à Sablé-sur-Sarthe. Découvrez nos services.",
 );
 
 const fadeUp = {
@@ -81,7 +81,7 @@ export default function ServicesPage() {
           >
             Ménage, vitrerie, grand nettoyage et aide à domicile :{" "}
             <strong>Luméa Services</strong> accompagne les <strong>particuliers</strong> à{" "}
-            <strong>La Flèche</strong> et dans les communes à environ 20 km autour,
+            <strong>La Flèche</strong> et dans les communes situées dans un rayon de 20 km, ainsi qu’à Sablé-sur-Sarthe,
             avec des prestations sur mesure.
           </motion.p>
 
@@ -159,7 +159,7 @@ export default function ServicesPage() {
 
             <p className="text-gray-600 text-center max-w-2xl">
               Ménage, vitrerie, grand nettoyage, accompagnement et assistance à domicile — à La Flèche
-              et dans les communes à environ 20 km autour.
+              et dans les communes situées dans un rayon de 20 km, ainsi qu’à Sablé-sur-Sarthe.
             </p>
           </motion.div>
 

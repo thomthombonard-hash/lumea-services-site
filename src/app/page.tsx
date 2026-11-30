@@ -10,7 +10,7 @@ import { homeQuoteServices } from "@/lib/homeQuoteServices";
 export const metadata = pageMetadata(
   "/",
   "Ménage à domicile à La Flèche et alentours | Luméa Services",
-  "Ménage à domicile à La Flèche à 31 € TTC/h et vitrerie à 34 € TTC/h. Devis gratuit, agence locale, interventions dans les communes à environ 20 km autour.",
+  "Ménage à 31 € TTC/h et vitres à 34 € TTC/h à La Flèche, dans un rayon de 20 km et à Sablé-sur-Sarthe. Devis gratuit, agence locale à votre écoute.",
   "/brand/lumea-home-hero.webp",
 );
 
@@ -78,7 +78,7 @@ const homeQuestions = [
   },
   {
     question: "Comment savoir si vous intervenez dans ma commune ?",
-    answer: "Nous intervenons à La Flèche et dans les communes à environ 20 km autour. Indiquez votre code postal dans la demande : l’agence vous confirmera si nous pouvons intervenir à votre adresse.",
+    answer: "Nous intervenons à La Flèche et dans les communes situées dans un rayon de 20 km, ainsi qu’à Sablé-sur-Sarthe. Indiquez votre code postal dans la demande : l’agence vous confirmera si nous pouvons intervenir à votre adresse.",
   },
 ];
 
@@ -94,7 +94,7 @@ export default function HomePage() {
               Votre ménage à domicile à La Flèche.
             </h1>
             <p className="mt-5 max-w-lg text-lg leading-relaxed text-[#37465b] lg:mt-7 lg:text-xl">
-              Retrouvez du temps pour vous avec notre ménage régulier, notre nettoyage de vitres et nos grands nettoyages à <strong>La Flèche</strong> et dans les communes à environ 20 km autour.
+              Retrouvez du temps pour vous avec notre ménage régulier, notre nettoyage de vitres et nos grands nettoyages à <strong>La Flèche</strong> et dans les communes situées dans un rayon de 20 km, ainsi qu’à Sablé-sur-Sarthe.
             </p>
             <HomeQuoteStart />
             <div className="mt-5 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-4">
@@ -227,7 +227,7 @@ export default function HomePage() {
               Luméa Services est une entreprise indépendante de services à la personne, installée au 4 rue Fontevrault à La Flèche. Nous organisons les interventions avec vous et restons disponibles à l’agence pour en assurer le suivi.
             </p>
             <p className="mt-4 max-w-xl leading-relaxed text-[#37465b]">
-              Vous nous indiquez les pièces à entretenir, vos priorités et les particularités de votre domicile. Nous définissons ensuite le temps prévu et les modalités du passage, à La Flèche ou dans les communes à environ 20 km autour, selon votre adresse.
+              Vous nous indiquez les pièces à entretenir, vos priorités et les particularités de votre domicile. Nous définissons ensuite le temps prévu et les modalités du passage, à La Flèche ou dans les communes situées dans un rayon de 20 km, ainsi qu’à Sablé-sur-Sarthe, selon votre adresse.
             </p>
             <ul className="mt-6 space-y-3 text-[#263348]">
               <li className="flex items-start gap-3"><LumeaIcon name="team" className="mt-0.5 h-5 w-5 shrink-0 text-[#0d4772]" /> Des intervenants employés par Luméa, accompagnés dans leur travail.</li>
@@ -323,7 +323,7 @@ export default function HomePage() {
               <p><a className={callButton} href="tel:0673258816"><LumeaIcon name="phone" className="h-5 w-5 shrink-0" /> 06 73 25 88 16</a></p>
               <p><a className={secondaryLink} href="mailto:bonard@lumea-services.fr">bonard@lumea-services.fr</a></p>
             </address>
-            <p className="mt-4 text-[#445267]">Joignable du lundi au vendredi, de 9 h à 18 h.</p>
+            <p className="mt-4 text-[#445267]">Joignable du lundi au vendredi, de 9 h à 17 h 30.</p>
             <a href={localAgency.directions} className={`mt-5 ${secondaryLink}`}>Itinéraire vers l’agence <span aria-hidden="true">↗</span></a>
           </div>
           <QuickContactForm />

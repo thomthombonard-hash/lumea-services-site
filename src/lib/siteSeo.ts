@@ -1,4 +1,4 @@
-import { nearbyCommunes } from "@/lib/interventionAreas";
+import { servedCommunes } from "@/lib/interventionAreas";
 import type { Metadata } from "next";
 
 export const siteOrigin = "https://www.lumea-services.fr";
@@ -50,7 +50,13 @@ export const homeStructuredData = {
         addressLocality: "La Flèche",
         addressCountry: "FR",
       },
-      areaServed: nearbyCommunes.map((name) => ({ "@type": "City", name })),
+      openingHoursSpecification: [{
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        opens: "09:00",
+        closes: "17:30",
+      }],
+      areaServed: servedCommunes.map((name) => ({ "@type": "City", name })),
     },
   ],
 };

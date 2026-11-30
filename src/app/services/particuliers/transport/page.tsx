@@ -49,7 +49,7 @@ export default function Page() {
               <p className="text-sm font-bold uppercase tracking-wider text-[#0d4772]">Une aide pour vos déplacements</p>
               <h1 className="mt-3" style={{ fontSize: "clamp(2.1rem, 3.5vw, 3.5rem)" }}>Accompagnement temporaire à La Flèche</h1>
               <p className="mt-5 text-lg leading-relaxed">Une difficulté temporaire de mobilité complique vos déplacements du quotidien ? Luméa Services étudie avec vous un accompagnement individuel, depuis ou vers votre domicile, dans le cadre de son offre de services à la personne.</p>
-              <p className="mt-4 leading-relaxed">Notre agence privilégie La Flèche et les communes à environ 20 km autour. Le trajet, les horaires et l’aide à prévoir sont étudiés avant confirmation.</p>
+              <p className="mt-4 leading-relaxed">Notre agence privilégie La Flèche et les communes dans un rayon de 20 km, ainsi qu’à Sablé-sur-Sarthe. Le trajet, les horaires et l’aide à prévoir sont étudiés avant confirmation.</p>
               <div className="mt-7 flex flex-wrap gap-3"><Link href={quoteHref} className="site-page-button">Étudier mon besoin</Link><a href="tel:0673258816" className="site-page-button-secondary">Appeler l’agence</a></div>
             </div>
             <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-[#e9dfce]">

@@ -18,8 +18,8 @@ export default function Page() {
       title={title}
       path={path}
       quoteService="menage"
-      subtitle="Une maison entretenue, du temps pour vous. Luméa Services organise votre ménage régulier ou ponctuel à La Flèche et dans les communes à environ 20 km autour, avec un interlocuteur à l’agence pour suivre vos prestations."
-      locationLine="La Flèche et environ 20 km autour, selon votre adresse"
+      subtitle="Une maison entretenue, du temps pour vous. Luméa Services organise votre ménage régulier ou ponctuel à La Flèche et dans les communes situées dans un rayon de 20 km, ainsi qu’à Sablé-sur-Sarthe, avec un interlocuteur à l’agence pour suivre vos prestations."
+      locationLine="La Flèche, ses alentours à 20 km et Sablé-sur-Sarthe, selon votre adresse"
       img="/optimized/ménage.webp"
       imgAlt="Ménage à domicile à La Flèche"
       introduction="Cuisine, salle de bain, pièces de vie ou chambres : nous définissons ensemble les tâches à réaliser et les priorités de chaque passage. Votre aide ménagère intervient dans le cadre de la prestation convenue avec l’agence."
@@ -75,7 +75,7 @@ export default function Page() {
         {
           title: "Une agence de proximité à La Flèche",
           paragraphs: [
-            "Notre agence est située au 4 rue Fontevrault à La Flèche. Nous organisons également des interventions dans les communes à environ 20 km autour, selon votre adresse et les possibilités du planning.",
+            "Notre agence est située au 4 rue Fontevrault à La Flèche. Nous organisons également des interventions dans les communes situées dans un rayon de 20 km, ainsi qu’à Sablé-sur-Sarthe, selon votre adresse et les possibilités du planning.",
             "Vous cherchez une femme de ménage ou une aide ménagère à domicile ? Avec Luméa Services, votre demande, l’organisation des passages et le suivi sont gérés par l’agence. Contactez-nous pour vérifier votre secteur et préparer votre devis.",
           ],
         },

@@ -18,8 +18,8 @@ export default function Page() {
       title={title}
       path={path}
       quoteService="vitrerie"
-      subtitle="Retrouvez des fenêtres lumineuses et des baies vitrées propres. Luméa Services prend en charge le nettoyage de vos vitres à La Flèche et dans les communes à environ 20 km autour, avec les produits et le matériel nécessaires à l’intervention."
-      locationLine="La Flèche et environ 20 km autour, selon votre adresse"
+      subtitle="Retrouvez des fenêtres lumineuses et des baies vitrées propres. Luméa Services prend en charge le nettoyage de vos vitres à La Flèche et dans les communes situées dans un rayon de 20 km, ainsi qu’à Sablé-sur-Sarthe, avec les produits et le matériel nécessaires à l’intervention."
+      locationLine="La Flèche, ses alentours à 20 km et Sablé-sur-Sarthe, selon votre adresse"
       img="/optimized/vitrepart.webp"
       imgAlt="Nettoyage de vitres pour particuliers"
       introduction="Nous préparons la prestation en fonction de vos vitrages et de leurs conditions d’accès. Le devis précise les surfaces à traiter et les travaux convenus pour vos fenêtres, portes-fenêtres, baies vitrées ou vérandas accessibles."
@@ -75,7 +75,7 @@ export default function Page() {
         {
           title: "Votre interlocuteur pour la vitrerie à La Flèche",
           paragraphs: [
-            "Luméa Services organise le nettoyage de vitres des particuliers depuis son agence de La Flèche, avec des interventions dans les communes à environ 20 km autour selon les adresses et le planning.",
+            "Luméa Services organise le nettoyage de vitres des particuliers depuis son agence de La Flèche, avec des interventions dans les communes situées dans un rayon de 20 km, ainsi qu’à Sablé-sur-Sarthe selon les adresses et le planning.",
             "Vous pouvez associer ce besoin à une demande de ménage ou de grand nettoyage. Nous distinguons les tâches et les tarifs dans votre devis pour que vous sachiez ce qui sera réalisé.",
           ],
         },

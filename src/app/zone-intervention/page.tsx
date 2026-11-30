@@ -3,7 +3,7 @@ import JsonLd from "@/components/JsonLd";
 import { localAreas, nearbyCommunes } from "@/lib/interventionAreas";
 import { pageMetadata, siteOrigin } from "@/lib/siteSeo";
 
-export const metadata = pageMetadata("/zone-intervention", "Ménage autour de La Flèche : notre zone | Luméa Services", "Ménage, vitres et grand nettoyage à La Flèche et environ 20 km autour : Clermont-Créans, Bazouges Cré sur Loir, Crosmières et les communes voisines.");
+export const metadata = pageMetadata("/zone-intervention", "Ménage autour de La Flèche : notre zone | Luméa Services", "Ménage, vitres et grand nettoyage à La Flèche, dans un rayon de 20 km, ainsi qu’à Sablé-sur-Sarthe. Consultez notre zone et demandez un devis.");
 
 export default function InterventionAreaPage() {
   return (
@@ -16,16 +16,17 @@ export default function InterventionAreaPage() {
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <Link href="/" className="text-sm font-semibold underline underline-offset-4">Accueil</Link>
           <p className="mt-7 text-sm font-bold uppercase tracking-wider text-[#0d4772]">Notre secteur de proximité</p>
-          <h1 className="mt-3 max-w-4xl">À La Flèche et environ 20 km autour</h1>
-          <p className="mt-5 max-w-3xl text-lg leading-relaxed">Pour votre ménage, vos vitres ou un grand nettoyage, nous privilégions la proximité avec notre agence de La Flèche. Expliquez-nous votre besoin et indiquez votre adresse pour préparer votre devis.</p>
+          <h1 className="mt-3 max-w-4xl">La Flèche et ses alentours, ainsi que Sablé-sur-Sarthe</h1>
+          <p className="mt-5 max-w-3xl text-lg leading-relaxed">Pour votre ménage, vos vitres ou un grand nettoyage, nous intervenons à La Flèche, dans les communes à 20 km maximum autour, ainsi qu’à Sablé-sur-Sarthe. Expliquez-nous votre besoin et indiquez votre adresse pour préparer votre devis.</p>
           <div className="mt-7 flex flex-wrap gap-3"><Link href="/contact#prenom" className="site-page-button">Demander un devis dans ma commune</Link><a href="tel:0673258816" className="site-page-button-secondary">06 73 25 88 16</a></div>
         </div>
       </section>
       <section className="site-page-section">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
-          <h2 className="text-3xl font-bold text-[#0d1c35]">Les communes autour de l’agence</h2>
-          <p className="mt-4 max-w-3xl leading-relaxed">Notre secteur comprend notamment les communes ci-dessous. Cette liste est indicative : pour une adresse en limite de secteur ou une commune non citée, contactez-nous. L’organisation dépend du lieu exact, de la prestation et des disponibilités.</p>
+          <h2 className="text-3xl font-bold text-[#0d1c35]">Notre secteur autour de La Flèche</h2>
+          <p className="mt-4 max-w-3xl leading-relaxed">Notre secteur comprend notamment les communes ci-dessous, dans un rayon de 20 km autour de La Flèche. Pour une adresse en limite de secteur ou une commune non citée, contactez-nous. L’organisation dépend du lieu exact, de la prestation et des disponibilités.</p>
           <ul className="mt-6 flex flex-wrap gap-3">{nearbyCommunes.map((name) => <li key={name} className="rounded-full border border-[#dce4ec] bg-[#f2f7fb] px-4 py-2 text-sm font-semibold">{name}</li>)}</ul>
+          <div className="site-page-card mt-6 p-6"><h3 className="text-xl font-bold text-[#0d2446]">Également à Sablé-sur-Sarthe</h3><p className="mt-3 leading-relaxed">En complément du secteur de proximité autour de La Flèche, nous intervenons aussi à Sablé-sur-Sarthe pour le ménage, les vitres et le grand nettoyage. Indiquez votre adresse et vos disponibilités dans votre demande : notre agence confirme les possibilités de passage.</p><Link href="/contact#prenom" className="mt-4 inline-flex font-bold text-[#0d4772] underline underline-offset-4">Demander mon devis à Sablé-sur-Sarthe</Link></div>
           <div className="mt-9 grid gap-5 md:grid-cols-3">{localAreas.map((area) => (
             <article key={area.slug} className="site-page-card flex flex-col p-6"><h3 className="text-xl font-bold text-[#0d2446]">{area.name}</h3><p className="mt-3 flex-1 leading-relaxed">{area.summary}</p><Link href={`/zone-intervention/${area.slug}`} className="mt-5 font-bold text-[#0d4772] underline underline-offset-4">Nos services à {area.name} →</Link></article>
           ))}</div>

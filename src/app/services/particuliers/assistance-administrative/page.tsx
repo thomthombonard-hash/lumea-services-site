@@ -6,7 +6,7 @@ const path = "/services/particuliers/assistance-administrative";
 export const metadata = pageMetadata(
   path,
   "Assistance administrative à domicile à La Flèche | Luméa Services",
-  "Aide aux démarches, courriers et classement des documents à domicile, à La Flèche et dans les communes à environ 20 km autour.",
+  "Aide aux démarches, courriers et classement à domicile : La Flèche, les communes dans un rayon de 20 km et Sablé-sur-Sarthe. Devis personnalisé.",
 );
 
 export default function Page() {

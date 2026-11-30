@@ -1,7 +1,43 @@
 export const nearbyCommunes = [
-  "La Flèche", "Bazouges Cré sur Loir", "Clermont-Créans", "Crosmières",
-  "Mareil-sur-Loir", "Thorée-les-Pins", "Villaines-sous-Malicorne", "Bousse", "Ligron",
+  "La Flèche",
+  "Bazouges Cré sur Loir",
+  "Clermont-Créans",
+  "Crosmières",
+  "Mareil-sur-Loir",
+  "Thorée-les-Pins",
+  "Villaines-sous-Malicorne",
+  "Bousse",
+  "Ligron",
+  "Le Bailleul",
+  "Courcelles-la-Forêt",
+  "Arthezé",
+  "Les Rairies",
+  "Saint-Jean-de-la-Motte",
+  "Luché-Pringé",
+  "Montigné-lès-Rairies",
+  "La Chapelle-d’Aligné",
+  "Durtal",
+  "Malicorne-sur-Sarthe",
+  "Savigné-sous-le-Lude",
+  "La Fontaine-Saint-Martin",
+  "Mézeray",
+  "Mansigné",
+  "Louailles",
+  "Dureil",
+  "Baugé-en-Anjou",
+  "Huillé-Lézigné",
+  "Le Lude",
+  "Vion",
+  "Oizé",
+  "Cérans-Foulletourte",
+  "Parcé-sur-Sarthe",
+  "Notre-Dame-du-Pé",
+  "Jarzé Villages",
+  "Noyen-sur-Sarthe",
+  "Saint-Jean-du-Bois"
 ];
+
+export const servedCommunes = [...nearbyCommunes, "Sablé-sur-Sarthe"];
 
 export const localAreas = [
   {

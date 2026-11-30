@@ -13,7 +13,7 @@ import GlobalFloatingActions from "@/components/GlobalFloatingActions";
 export const metadata: Metadata = {
   title: "Luméa Services - Ménage & nettoyage à La Flèche",
   description:
-    "Services à la personne à domicile : ménage, vitrerie, grand nettoyage et assistance pour les particuliers à La Flèche et dans les communes à environ 20 km autour.",
+    "Ménage, vitrerie, grand nettoyage et assistance à domicile à La Flèche, dans un rayon de 20 km, ainsi qu’à Sablé-sur-Sarthe. Devis gratuit.",
   metadataBase: new URL(siteOrigin),
 };
 
@@ -92,7 +92,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               <Link href="/" className="text-xl font-extrabold hover:underline">Luméa Services</Link>
               <p className="mt-2 text-sm text-slate-200">4 rue Fontevrault, 72200 La Flèche</p>
               <a href="tel:0673258816" className="mt-4 inline-flex min-h-11 items-center font-bold hover:underline">06 73 25 88 16</a>
-              <p className="text-sm text-slate-200">La Flèche et environ 20 km autour</p>
+              <p className="text-sm text-slate-200">La Flèche, ses alentours à 20 km et Sablé-sur-Sarthe</p>
             </div>
             <nav aria-label="Pied de page Luméa" className="grid content-start gap-2 text-sm">
               <Link href="/" className="hover:underline">Accueil</Link>

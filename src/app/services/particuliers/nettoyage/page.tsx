@@ -18,8 +18,8 @@ export default function Page() {
       title={title}
       path={path}
       quoteService="nettoyage"
-      subtitle="Un déménagement, des travaux terminés ou un logement qui a besoin d’un nettoyage approfondi ? Luméa Services prépare une intervention sur devis à La Flèche et dans les communes à environ 20 km autour, en fonction de l’état des lieux et des tâches à réaliser."
-      locationLine="La Flèche et environ 20 km autour, selon votre adresse"
+      subtitle="Un déménagement, des travaux terminés ou un logement qui a besoin d’un nettoyage approfondi ? Luméa Services prépare une intervention sur devis à La Flèche et dans les communes situées dans un rayon de 20 km, ainsi qu’à Sablé-sur-Sarthe, en fonction de l’état des lieux et des tâches à réaliser."
+      locationLine="La Flèche, ses alentours à 20 km et Sablé-sur-Sarthe, selon votre adresse"
       img="/optimized/gros.webp"
       imgAlt="Grand nettoyage et remise en état"
       introduction="Un grand nettoyage demande de définir précisément le travail à effectuer. Nous établissons avec vous la liste des pièces, des surfaces et des équipements concernés ; seules les tâches retenues au devis sont incluses."
