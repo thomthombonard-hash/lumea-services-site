@@ -51,7 +51,13 @@ const faqs: FAQ[] = [
     category: "Fonctionnement & tarifs",
     question: "Fournissez-vous le matériel et les produits d’entretien ?",
     answer:
-      "Nous pouvons utiliser votre matériel et vos produits si vous le préférez, ou vous proposer des solutions adaptées. Nous définissons ensemble l’organisation adaptée à votre domicile avant la première intervention.",
+      "Pour le ménage à domicile, les produits et le matériel sont à fournir par vos soins. Pour le nettoyage de vitres, Luméa Services fournit les produits et le matériel sans supplément. Pour un grand nettoyage, ces modalités sont précisées dans le devis. Nous faisons le point avec vous avant le premier passage.",
+  },
+  {
+    category: "Fonctionnement & tarifs",
+    question: "Quels sont vos tarifs pour le ménage et les vitres ?",
+    answer:
+      "Le ménage à domicile est facturé 31 € TTC par heure, avec les produits et le matériel du client. La vitrerie est facturée 34 € TTC par heure, produits et matériel fournis par Luméa Services. Il n’y a pas de supplément sur ces tarifs. Le grand nettoyage fait l’objet d’un devis personnalisé selon le logement et les tâches prévues.",
   },
   {
     category: "Fonctionnement & tarifs",

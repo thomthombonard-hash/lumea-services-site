@@ -4,6 +4,7 @@ import Link from "next/link";
 import { siteOrigin } from "@/lib/siteSeo";
 import Header from "./Header";
 import ChristmasSeason from "@/components/ChristmasSeason";
+import { ChristmasContestTeaser } from "@/components/ChristmasContest";
 import { christmasSeasonBootstrap } from "@/lib/christmasSeason";
 import CookieConsent from "@/components/CookieConsent";
 import AnalyticsConsent from "@/components/AnalyticsConsent";
@@ -12,7 +13,7 @@ import GlobalFloatingActions from "@/components/GlobalFloatingActions";
 export const metadata: Metadata = {
   title: "Luméa Services - Ménage & nettoyage à La Flèche",
   description:
-    "Services à la personne à domicile : ménage, vitrerie, grand nettoyage et assistance pour les particuliers à La Flèche, La Suze-sur-Sarthe et les environs.",
+    "Services à la personne à domicile : ménage, vitrerie, grand nettoyage et assistance pour les particuliers à La Flèche et dans les communes à environ 20 km autour.",
   metadataBase: new URL(siteOrigin),
 };
 
@@ -75,11 +76,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
         {/* === HEADER GLOBAL === */}
+        <a href="#contenu" className="site-skip-link">Aller au contenu</a>
         <Header />
 
         {/* === CONTENU DES PAGES === */}
-        <div className="site-main flex-grow">
+        <div id="contenu" tabIndex={-1} className="site-main flex-grow">
           <ChristmasSeason />
+          <ChristmasContestTeaser />
           {children}
         </div>
 
@@ -88,11 +91,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <div>
               <Link href="/" className="text-xl font-extrabold hover:underline">Luméa Services</Link>
               <p className="mt-2 text-sm text-slate-200">4 rue Fontevrault, 72200 La Flèche</p>
+              <a href="tel:0673258816" className="mt-4 inline-flex min-h-11 items-center font-bold hover:underline">06 73 25 88 16</a>
+              <p className="text-sm text-slate-200">La Flèche et environ 20 km autour</p>
             </div>
             <nav aria-label="Pied de page Luméa" className="grid content-start gap-2 text-sm">
               <Link href="/" className="hover:underline">Accueil</Link>
               <Link href="/services" className="hover:underline">Nos services</Link>
               <Link href="/qui-peut-maider" className="hover:underline">Qui peut m’aider ?</Link>
+              <Link href="/zone-intervention" className="hover:underline">Zone d’intervention</Link>
+              <Link href="/contact" className="hover:underline">Contact et devis</Link>
+              <Link href="/recrutement" className="hover:underline">Recrutement</Link>
               <Link href="/faq" className="hover:underline">FAQ</Link>
               <Link href="/concours-noel-2026" className="hover:underline">Concours de Noël 2026</Link>
             </nav>

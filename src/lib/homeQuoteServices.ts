@@ -2,16 +2,16 @@ export const homeQuoteServices = [
   {
     slug: "menage",
     title: "Ménage à domicile",
-    description: "Entretien régulier ou ponctuel des sols, de la cuisine et des sanitaires.",
+    description: "Sols, poussières, cuisine et sanitaires : un entretien régulier ou ponctuel, adapté à vos priorités et à votre logement.",
   },
   {
     slug: "vitrerie",
     title: "Nettoyage de vitres",
-    description: "Fenêtres, baies vitrées et vérandas accessibles, selon la configuration du logement.",
+    description: "Fenêtres, baies vitrées et vérandas accessibles. Produits et matériel fournis pour une intervention ponctuelle ou régulière.",
   },
   {
     slug: "nettoyage",
     title: "Grand nettoyage",
-    description: "Remise en état du logement après un déménagement, des travaux ou une longue absence.",
+    description: "Un nettoyage approfondi de votre maison ou appartement après un déménagement, des travaux ou une longue absence, sur devis personnalisé.",
   },
 ] as const;

@@ -31,6 +31,10 @@ const SERVICES_MENU: {
 
 export default function Header() {
   const pathname = usePathname();
+  return <HeaderNavigation key={pathname} pathname={pathname} />;
+}
+
+function HeaderNavigation({ pathname }: { pathname: string }) {
 
   const [menuOpen, setMenuOpen] = useState(false);
   const menuToggleRef = useRef<HTMLButtonElement>(null);
@@ -44,12 +48,6 @@ export default function Header() {
   const [servicesMobileOpen, setServicesMobileOpen] = useState(false);
 
   useEffect(() => {
-    setServicesOpen(false);
-    setMenuOpen(false);
-    setServicesMobileOpen(false);
-  }, [pathname]);
-
-  useEffect(() => {
     const onDown = (e: MouseEvent) => {
       if (!dropdownRef.current) return;
       if (!dropdownRef.current.contains(e.target as Node)) setServicesOpen(false);
@@ -58,7 +56,23 @@ export default function Header() {
     return () => document.removeEventListener("mousedown", onDown);
   }, []);
 
+  useEffect(() => {
+    if (!menuOpen) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    document.documentElement.dataset.mobileMenu = "open";
+    const desktop = window.matchMedia("(min-width: 1280px)");
+    const closeOnDesktop = () => { if (desktop.matches) setMenuOpen(false); };
+    desktop.addEventListener("change", closeOnDesktop);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      delete document.documentElement.dataset.mobileMenu;
+      desktop.removeEventListener("change", closeOnDesktop);
+    };
+  }, [menuOpen]);
+
   const navLinks = [
+    { name: "Zone d’intervention", href: "/zone-intervention" },
     { name: "À propos", href: "/a-propos" },
     { name: "FAQ", href: "/faq" },
     { name: "Contact", href: "/contact" },
@@ -75,7 +89,7 @@ export default function Header() {
     `${mobileRow} ${active ? "bg-[#e7f1f8] text-[#0d2446]" : "hover:bg-[#f2f7fb]"}`;
 
   const desktopLinkClass = (href: string) =>
-    pathname === href ? "underline underline-offset-4" : "hover:underline hover:underline-offset-4";
+    (pathname === href || (href === "/zone-intervention" && pathname.startsWith("/zone-intervention/"))) ? "underline underline-offset-4" : "hover:underline hover:underline-offset-4";
 
   return (
     <header
@@ -88,7 +102,7 @@ export default function Header() {
       }}
     >
       <div className="mx-auto flex h-[4.25rem] w-full max-w-[105rem] items-center justify-between gap-4 px-5 xl:h-[4.75rem] xl:px-8 2xl:px-12">
-        <nav aria-label="Navigation principale" className="hidden min-w-0 flex-1 items-center gap-4 whitespace-nowrap text-sm font-medium xl:flex 2xl:gap-8 2xl:text-base">
+        <nav aria-label="Navigation principale" className="hidden min-w-0 flex-1 items-center gap-3 whitespace-nowrap text-sm font-medium xl:flex 2xl:gap-5 2xl:text-base">
           <Link href="/" aria-current={pathname === "/" ? "page" : undefined} className={desktopLinkClass("/")}>
             Accueil
           </Link>
@@ -162,11 +176,11 @@ export default function Header() {
             )}
           </div>
 
-          <Link href="/qui-peut-maider" className={desktopLinkClass("/qui-peut-maider")}>
+          <Link href="/qui-peut-maider" aria-current={pathname === "/qui-peut-maider" ? "page" : undefined} className={desktopLinkClass("/qui-peut-maider")}>
             Qui peut m’aider ?
           </Link>
-          {navLinks.map((link) => (
-            <Link key={link.href} href={link.href} className={desktopLinkClass(link.href)}>
+          {navLinks.filter((link) => link.href !== "/recrutement").map((link) => (
+            <Link key={link.href} href={link.href} aria-current={pathname === link.href ? "page" : undefined} className={desktopLinkClass(link.href)}>
               {link.name}
             </Link>
           ))}

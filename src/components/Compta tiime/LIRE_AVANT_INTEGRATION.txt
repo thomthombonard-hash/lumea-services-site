@@ -1,0 +1,69 @@
+MISE EN AVANT DU CONCOURS DE NOËL 2026
+Luméa Services particuliers - www.lumea-services.fr
+Préparation du 20 novembre 2026
+
+CE QUI EST PRÉPARÉ
+- Un encart bleu nuit et doré en haut de l’accueil.
+- Une page dédiée /concours-noel-2026 présentant les trois lots.
+- Le règlement PDF accessible et téléchargeable depuis la page.
+- Un bouton de partage : partage natif du téléphone ou copie du lien.
+- Une invitation facultative à faire passer le mot, sans chance supplémentaire.
+- Un lien dans le pied de page et l’ajout de la page au sitemap.
+- Une mise à jour des libellés selon les dates du concours, heure de Paris.
+- L’encart d’accueil s’efface après le 24 décembre 2026 à midi.
+- La page reste accessible après la clôture pour consulter le règlement.
+
+POINT À COMPLÉTER AVANT LA MISE EN LIGNE
+Le lien exact de la publication Facebook n’est pas encore connu.
+Le champ facebookUrl de src/lib/christmasContest.ts vaut donc null.
+Transmettre le lien de la page officielle ou, idéalement, celui de la publication
+pour que le bouton puisse être relié à la bonne destination.
+Aucun lien inventé et aucun bouton envoyant vers une page inexistante.
+En l’absence de ce lien, les consignes expliquent où participer, sans bouton direct.
+
+INTÉGRATION
+1. Ouvrir le dossier du site LUMÉA SERVICES PARTICULIERS, pas le site Pro.
+2. Faire une copie du projet ou vérifier l’état de travail Git.
+3. Copier les dossiers src et public de ce pack dans le projet en fusionnant
+   les dossiers. Remplacer seulement les fichiers contenus dans ce pack.
+   Ne pas supprimer les autres fichiers du site.
+4. Renseigner le lien Facebook exact dans src/lib/christmasContest.ts.
+5. Lancer npm run build dans le projet.
+
+FICHIERS CONTENUS
+- src/app/page.tsx
+- src/app/layout.tsx
+- src/app/concours-noel-2026/page.tsx
+- src/components/ChristmasContest.tsx
+- src/lib/christmasContest.ts
+- public/sitemap.xml
+- public/documents/reglement-concours-noel-2026.pdf
+
+SOURCE ET VÉRIFICATIONS
+Préparé sur la dernière version du dépôt particuliers consultée :
+3c4a8dcaf3f46a85b3140259423227845dc59742.
+Le lien vers Luméa Services Pro et la séparation des offres sont conservés.
+Le build Next.js et les vérifications de types ont réussi.
+Six contrôles des frontières de dates ont réussi.
+Le contenu des lots, les montants et les liens du HTML ont été contrôlés.
+Le PDF embarqué est identique au règlement fourni.
+La prévisualisation interactive dans un navigateur n’était pas disponible ici.
+Le fichier apercu-concours.html est un aperçu de lecture du HTML produit par Next,
+avec styles et images intégrés. Les boutons JavaScript y sont désactivés ;
+les interactions fonctionnent dans les composants intégrés au vrai site.
+
+ADRESSES APRÈS DÉPLOIEMENT
+Page : https://www.lumea-services.fr/concours-noel-2026
+Règlement : https://www.lumea-services.fr/documents/reglement-concours-noel-2026.pdf
+Utiliser le lien public du règlement dans la publication Facebook.
+
+POUR PUBLIER APRÈS INTÉGRATION ET VÉRIFICATION DU LIEN FACEBOOK
+npm run build
+git add -- src/app/page.tsx src/app/layout.tsx src/app/concours-noel-2026/page.tsx src/components/ChristmasContest.tsx src/lib/christmasContest.ts public/sitemap.xml public/documents/reglement-concours-noel-2026.pdf
+git commit -m "Ajouter le concours de Noel 2026 Lumea Services"
+git push origin HEAD
+
+La participation reste exclusivement sur la publication officielle Facebook.
+Le site ne recueille pas de nouvelle inscription ni de nouvelle donnée de concours.
+Les règles, délais et modalités d’attribution du PDF doivent aussi être respectés
+lors de l’organisation effective du tirage et des prestations.

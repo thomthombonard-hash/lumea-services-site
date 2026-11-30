@@ -564,3 +564,15 @@ html[data-christmas="2026"] .contest-page {
   from { translate: 0 .7rem; opacity: .35; }
   to { translate: 0 0; opacity: 1; }
 }
+
+/* Finitions de navigation et de lecture. */
+.site-skip-link { position: fixed; inset: .75rem auto auto .75rem; z-index: 100; transform: translateY(-180%); border-radius: .75rem; padding: .875rem 1.25rem; background: #0d2446; color: white; font-weight: 700; }
+.site-skip-link:focus { transform: translateY(0); }
+.site-main :is(h1, h2, h3) { text-wrap: balance; }
+.site-main p { text-wrap: pretty; }
+.site-header :is(a, button):focus-visible,
+.site-footer a:focus-visible,
+.site-floating-actions :is(a, button):focus-visible { outline: 2px solid #0d4772; outline-offset: 3px; }
+.site-footer a:focus-visible { outline-color: #ffbd3b; }
+html[data-mobile-menu="open"] .site-floating-actions { display: none; }
+@media print { .site-floating-actions, .site-skip-link { display: none; } }

@@ -1,3 +1,4 @@
+import { nearbyCommunes } from "@/lib/interventionAreas";
 import type { Metadata } from "next";
 
 export const siteOrigin = "https://www.lumea-services.fr";
@@ -49,7 +50,7 @@ export const homeStructuredData = {
         addressLocality: "La Flèche",
         addressCountry: "FR",
       },
-      areaServed: ["La Flèche", "La Suze-sur-Sarthe"].map((name) => ({ "@type": "City", name })),
+      areaServed: nearbyCommunes.map((name) => ({ "@type": "City", name })),
     },
   ],
 };

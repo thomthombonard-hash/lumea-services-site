@@ -1,16 +1,16 @@
+import InterventionAreaSection from "@/components/InterventionAreaSection";
 import { HomeQuoteStart, QuickContactForm } from "@/components/HomeForms";
 import JsonLd from "@/components/JsonLd";
 import { homeStructuredData, pageMetadata } from "@/lib/siteSeo";
 import Image from "next/image";
 import Link from "next/link";
 import LumeaIcon from "@/components/LumeaIcon";
-import { ChristmasContestTeaser } from "@/components/ChristmasContest";
 import { homeQuoteServices } from "@/lib/homeQuoteServices";
 
 export const metadata = pageMetadata(
   "/",
   "Ménage à domicile à La Flèche et alentours | Luméa Services",
-  "Ménage régulier ou ponctuel, nettoyage de vitres et grand nettoyage à La Flèche, La Suze-sur-Sarthe et alentours. Demandez un devis gratuit.",
+  "Ménage à domicile à La Flèche à 31 € TTC/h et vitrerie à 34 € TTC/h. Devis gratuit, agence locale, interventions dans les communes à environ 20 km autour.",
   "/brand/lumea-home-hero.webp",
 );
 
@@ -31,7 +31,7 @@ const serviceSteps = [
   },
   {
     title: "On prépare votre devis",
-    description: "Nous faisons le point sur le logement, la fréquence et les tâches à prévoir, puis nous vous transmettons une proposition.",
+    description: "Nous précisons les tâches, la durée estimée et les conditions d’intervention. Une visite peut être organisée pour chiffrer votre besoin.",
   },
   {
     title: "On organise la première intervention",
@@ -58,15 +58,27 @@ const commitments = [
 const homeQuestions = [
   {
     question: "Puis-je demander un ménage ponctuel ?",
-    answer: "Oui. Nous proposons des prestations ponctuelles et des passages réguliers. Indiquez-nous les pièces et les tâches à prévoir pour que nous puissions établir votre devis.",
+    answer: "Oui. Vous pouvez demander un passage ponctuel ou des interventions régulières, selon vos besoins et les disponibilités. Pour un logement très encrassé ou un déménagement, nous préparons un devis de grand nettoyage adapté.",
   },
   {
     question: "Que se passe-t-il après ma demande de devis ?",
     answer: "L’agence vous contacte pour préciser votre besoin. Si une visite est utile pour chiffrer la prestation, nous la convenons avec vous. Vous recevez ensuite un devis gratuit et sans engagement.",
   },
   {
+    question: "Combien coûtent le ménage et le nettoyage des vitres ?",
+    answer: "Le ménage est proposé à 31 € TTC par heure et le nettoyage de vitres à 34 € TTC par heure, sans supplément. Le grand nettoyage est chiffré sur devis selon le logement et les tâches souhaitées.",
+  },
+  {
+    question: "Qui fournit les produits et le matériel ?",
+    answer: "Pour le ménage, vous mettez à disposition vos produits et votre matériel. Pour la vitrerie, Luméa Services fournit les produits et le matériel sans supplément. Les modalités d’un grand nettoyage sont précisées au devis.",
+  },
+  {
+    question: "Luméa Services emploie-t-elle les intervenants ?",
+    answer: "Oui. Nous intervenons en mode prestataire : Luméa Services emploie les intervenants et organise les passages. Vous échangez avec l’agence pour le devis, le planning et le suivi, puis recevez la facture des prestations réalisées.",
+  },
+  {
     question: "Comment savoir si vous intervenez dans ma commune ?",
-    answer: "Nous intervenons à La Flèche, à La Suze-sur-Sarthe et dans les environs. Indiquez votre code postal dans la demande : l’agence vous confirmera si nous pouvons intervenir à votre adresse.",
+    answer: "Nous intervenons à La Flèche et dans les communes à environ 20 km autour. Indiquez votre code postal dans la demande : l’agence vous confirmera si nous pouvons intervenir à votre adresse.",
   },
 ];
 
@@ -74,7 +86,6 @@ export default function HomePage() {
   return (
     <main className="lumea-home min-h-screen bg-white text-[#0d1c35]">
       <JsonLd data={homeStructuredData} />
-      <ChristmasContestTeaser />
       <section id="hero" className="bg-[#fcfcfb]">
         <div className={`${sectionWidth} grid items-center gap-9 pb-10 pt-12 sm:gap-12 sm:py-16 lg:grid-cols-[minmax(0,0.88fr)_minmax(0,1fr)] lg:gap-14 lg:py-20 xl:gap-20 xl:py-24`}>
           <div className="min-w-0">
@@ -83,7 +94,7 @@ export default function HomePage() {
               Votre ménage à domicile à La Flèche.
             </h1>
             <p className="mt-5 max-w-lg text-lg leading-relaxed text-[#37465b] lg:mt-7 lg:text-xl">
-              Ménage régulier, nettoyage de vitres et grand nettoyage à <strong>La Flèche</strong>, à La Suze-sur-Sarthe et dans les environs.
+              Retrouvez du temps pour vous avec notre ménage régulier, notre nettoyage de vitres et nos grands nettoyages à <strong>La Flèche</strong> et dans les communes à environ 20 km autour.
             </p>
             <HomeQuoteStart />
             <div className="mt-5 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-4">
@@ -130,6 +141,9 @@ export default function HomePage() {
             <h2 className={sectionTitle}>Nos services pour votre maison</h2>
             <Link href="/services" className={secondaryLink}>Voir tous les services <span aria-hidden="true">→</span></Link>
           </div>
+          <p className="mt-5 max-w-3xl text-lg leading-relaxed text-[#37465b]">
+            Entretenir votre maison chaque semaine, faire nettoyer les baies vitrées ou remettre un appartement au propre avant un déménagement : nous préparons une prestation adaptée à votre logement. Choisissez le service qui correspond à votre besoin pour découvrir les tâches proposées et les modalités du devis.
+          </p>
           <div className="mt-8 grid items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
             {homeQuoteServices.map((service) => (
               <Link
@@ -159,6 +173,33 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section aria-labelledby="home-pricing-title" className="border-b border-[#e5ebf1] py-12 sm:py-16 lg:py-20">
+        <div className={sectionWidth}>
+          <h2 id="home-pricing-title" className={sectionTitle}>Des tarifs annoncés avant votre premier passage</h2>
+          <div className="mt-7 grid gap-5 md:grid-cols-3">
+            <article className="rounded-2xl border border-[#dce4ec] bg-[#f7f9fc] p-5 sm:p-7">
+              <h3 className="text-xl font-extrabold">Ménage à domicile</h3>
+              <p className="mt-3 text-3xl font-extrabold">31 € TTC<span className="text-base font-semibold"> / heure</span></p>
+              <p className="mt-3 leading-relaxed text-[#445267]">Produits et matériel fournis par vos soins. La durée et la fréquence sont précisées au devis, sans supplément sur le tarif annoncé.</p>
+              <Link href="/services/particuliers/menage" className={`mt-4 ${secondaryLink}`}>Découvrir le ménage à domicile <span aria-hidden="true">→</span></Link>
+            </article>
+            <article className="rounded-2xl border border-[#dce4ec] bg-[#f7f9fc] p-5 sm:p-7">
+              <h3 className="text-xl font-extrabold">Nettoyage de vitres</h3>
+              <p className="mt-3 text-3xl font-extrabold">34 € TTC<span className="text-base font-semibold"> / heure</span></p>
+              <p className="mt-3 leading-relaxed text-[#445267]">Produits et matériel de vitrerie fournis par Luméa Services, sans supplément. Nous évaluons la durée selon vos vitrages et leur accessibilité.</p>
+              <Link href="/services/particuliers/vitrerie" className={`mt-4 ${secondaryLink}`}>Découvrir la vitrerie <span aria-hidden="true">→</span></Link>
+            </article>
+            <article className="rounded-2xl border border-[#dce4ec] bg-[#f7f9fc] p-5 sm:p-7">
+              <h3 className="text-xl font-extrabold">Grand nettoyage</h3>
+              <p className="mt-3 text-3xl font-extrabold">Sur devis</p>
+              <p className="mt-3 leading-relaxed text-[#445267]">Un chiffrage personnalisé selon la surface, l’état du logement et les tâches convenues. Décrivez votre besoin et joignez des photos si possible.</p>
+              <Link href="/services/particuliers/nettoyage" className={`mt-4 ${secondaryLink}`}>Préparer un grand nettoyage <span aria-hidden="true">→</span></Link>
+            </article>
+          </div>
+          <p className="mt-5 max-w-3xl leading-relaxed text-[#445267]">Pour les prestations éligibles, le crédit d’impôt peut représenter 50 % des dépenses retenues, selon votre situation et les plafonds disponibles. <a href="#credit-impot" className="font-bold underline underline-offset-4">Comprendre le crédit d’impôt et l’avance immédiate</a>.</p>
+        </div>
+      </section>
+
       <section aria-labelledby="home-steps-title" className="border-b border-[#e5ebf1] py-12 sm:py-16 lg:py-20">
         <div className={sectionWidth}>
           <h2 id="home-steps-title" className={sectionTitle}>Comment ça se passe ?</h2>
@@ -176,15 +217,20 @@ export default function HomePage() {
         </div>
       </section>
 
+      <InterventionAreaSection />
+
       <section id="presentation" className="bg-[#fcf3e2] py-12 sm:py-16 lg:py-20">
         <div className={`${sectionWidth} grid items-center gap-8 lg:grid-cols-2 lg:gap-16`}>
           <div>
             <h2 className={sectionTitle}>Pourquoi choisir Luméa Services ?</h2>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-[#37465b]">
-              Notre agence est à La Flèche. Nous intervenons aussi à La Suze-sur-Sarthe et dans les environs.
+              Luméa Services est une entreprise indépendante de services à la personne, installée au 4 rue Fontevrault à La Flèche. Nous organisons les interventions avec vous et restons disponibles à l’agence pour en assurer le suivi.
+            </p>
+            <p className="mt-4 max-w-xl leading-relaxed text-[#37465b]">
+              Vous nous indiquez les pièces à entretenir, vos priorités et les particularités de votre domicile. Nous définissons ensuite le temps prévu et les modalités du passage, à La Flèche ou dans les communes à environ 20 km autour, selon votre adresse.
             </p>
             <ul className="mt-6 space-y-3 text-[#263348]">
-              <li className="flex items-start gap-3"><LumeaIcon name="team" className="mt-0.5 h-5 w-5 shrink-0 text-[#0d4772]" /> Une équipe qui connaît votre logement et vos habitudes.</li>
+              <li className="flex items-start gap-3"><LumeaIcon name="team" className="mt-0.5 h-5 w-5 shrink-0 text-[#0d4772]" /> Des intervenants employés par Luméa, accompagnés dans leur travail.</li>
               <li className="flex items-start gap-3"><LumeaIcon name="quote" className="mt-0.5 h-5 w-5 shrink-0 text-[#0d4772]" /> Des prestations régulières ou ponctuelles, selon vos besoins.</li>
               <li className="flex items-start gap-3"><LumeaIcon name="pin" className="mt-0.5 h-5 w-5 shrink-0 text-[#0d4772]" /> Un interlocuteur à l’agence pour adapter vos passages.</li>
             </ul>
@@ -229,6 +275,9 @@ export default function HomePage() {
             <h2 className={sectionTitle}>Crédit d’impôt et Avance immédiate</h2>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-[#37465b]">
               Les prestations éligibles peuvent ouvrir droit à un crédit d’impôt de 50 %, dans les limites et conditions du dispositif. Avec l’Avance immédiate de l’Urssaf, une fois le service activé, vous réglez directement votre reste à charge.
+            </p>
+            <p className="mt-4 max-w-2xl leading-relaxed text-[#37465b]">
+              L’avance immédiate est un service optionnel et gratuit de l’Urssaf. L’agence peut vous accompagner dans l’inscription ; vous devez ensuite activer votre compte. L’avantage fiscal concerne les prestations éligibles à votre domicile et dépend de votre situation : il ne s’applique pas automatiquement à toute remise en état ou à un logement donné en location.
             </p>
             <Link href="/faq" className={`mt-5 ${secondaryLink}`}>Consulter la FAQ <span aria-hidden="true">→</span></Link>
           </div>
