@@ -17,7 +17,7 @@ type Props = {
   audience: "Particuliers";
   title: string;              // H1 SEO
   subtitle: string;           // intro courte
-  locationLine?: string;      // ex: "La Flèche • La Suze-sur-Sarthe • Sarthe"
+  locationLine?: string;      // ex: "La Flèche et environ 20 km autour"
   img: string;                // /optimized/xxx.webp
   imgAlt: string;
   bullets: string[];          // liste simple (lisible Google)

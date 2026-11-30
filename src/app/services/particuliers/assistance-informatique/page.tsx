@@ -15,9 +15,9 @@ export default function Page() {
       audience="Particuliers"
       path={path}
       title="Assistance informatique à domicile à La Flèche"
-      subtitle="Aide informatique simple et accessible : prise en main, installation, petits problèmes du quotidien à La Flèche et La Suze-sur-Sarthe."
+      subtitle="Aide informatique simple et accessible : prise en main, installation, petits problèmes du quotidien à La Flèche et dans les communes voisines."
       img="/optimized/assistanceinfo.webp"
-      imgAlt="Assistance informatique à domicile à La Flèche et La Suze-sur-Sarthe"
+      imgAlt="Assistance informatique à domicile à La Flèche et dans les communes voisines"
       bullets={[
         "Aide à l’utilisation ordinateur / tablette / smartphone",
         "Installation de logiciels et paramétrages simples",

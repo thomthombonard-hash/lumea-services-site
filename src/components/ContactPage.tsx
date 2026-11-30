@@ -19,7 +19,8 @@ export default function ContactPage({ queryValues }: { queryValues: Record<strin
   const query = new URLSearchParams(queryValues);
   const [form, setForm] = useState(() => {
     const postalCode = query.get("codePostal") ?? "";
-    const service = homeQuoteServices.find((item) => item.slug === query.get("service"));
+    const service = homeQuoteServices.find((item) => item.slug === query.get("service"))
+      ?? (query.get("service") === "transport" ? { title: "Accompagnement temporaire" } : undefined);
     const area = localAreas.find((item) => item.slug === query.get("commune"));
     const validPostalCode = /^[0-9]{5}$/.test(postalCode);
     return {

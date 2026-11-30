@@ -13,7 +13,7 @@ const faqs: FAQ[] = [
     category: "Particuliers",
     question: "Quels services de ménage à domicile propose Luméa Services ?",
     answer:
-      "Luméa Services propose du ménage à domicile sur mesure : entretien régulier ou ponctuel de votre maison (sols, poussière, cuisine, sanitaires, salle de bain, vitrerie légère…). Nous intervenons principalement à La Flèche, La Suze-sur-Sarthe et les communes alentours.",
+      "Luméa Services propose du ménage à domicile sur mesure : entretien régulier ou ponctuel de votre maison (sols, poussière, cuisine, sanitaires, salle de bain, vitrerie légère…). Nous intervenons principalement à La Flèche et dans les communes à environ 20 km autour.",
   },
   {
     category: "Particuliers",
@@ -39,7 +39,7 @@ const faqs: FAQ[] = [
     category: "Fonctionnement & tarifs",
     question: "Dans quelles villes interviennent les équipes de Luméa Services ?",
     answer:
-      "Nos équipes interviennent principalement à La Flèche, La Suze-sur-Sarthe et les communes proches. En cas de doute, contactez-nous avec votre adresse : nous vous confirmerons rapidement la possibilité d’intervention.",
+      "Nos équipes interviennent principalement à La Flèche et dans les communes à environ 20 km autour. En cas de doute, contactez-nous avec votre adresse : nous vous confirmerons rapidement la possibilité d’intervention.",
   },
   {
     category: "Fonctionnement & tarifs",
@@ -141,8 +141,8 @@ export default function FAQPage() {
             <p className="max-w-3xl mx-auto text-lg text-gray-700 leading-relaxed">
               Vous vous posez des questions sur nos prestations de{" "}
               <strong>ménage à domicile</strong> ou de{" "}
-              <strong>grand nettoyage à domicile</strong> autour de{" "}
-              <strong>La Flèche</strong> et <strong>La Suze-sur-Sarthe</strong> ?{" "}
+              <strong>grand nettoyage à domicile</strong> à{" "}
+              <strong>La Flèche et dans les communes à environ 20 km autour</strong> ?{" "}
               Cette foire aux questions regroupe les réponses essentielles
               pour l’entretien de votre domicile et votre accompagnement au quotidien.
             </p>

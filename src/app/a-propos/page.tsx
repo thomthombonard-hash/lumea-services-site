@@ -219,9 +219,9 @@ export default function AboutPage() {
               personne, <strong>Thomas Bonard</strong> a souhaité créer{" "}
               <strong>Luméa Services</strong> : une entreprise à taille humaine
               où la proximité, la bienveillance et la qualité du travail
-              priment avant tout. Implantée à <strong>La Flèche</strong> et{" "}
-              <strong>La Suze-sur-Sarthe</strong>, la société met un point
-              d’honneur à répondre avec rigueur aux besoins de chacun.
+              priment avant tout. Installée à <strong>La Flèche</strong>, la société
+              privilégie les interventions dans les communes à environ 20 km autour
+              de l’agence et répond avec rigueur aux besoins de chacun.
             </p>
 
             <p className="mt-3 text-gray-700 leading-relaxed">

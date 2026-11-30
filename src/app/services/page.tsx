@@ -6,7 +6,7 @@ import { pageMetadata } from "@/lib/siteSeo";
 export const metadata = pageMetadata(
   "/services",
   "Services à domicile pour particuliers | Luméa Services",
-  "Découvrez les prestations pour particuliers à La Flèche et La Suze-sur-Sarthe : ménage, vitrerie, grand nettoyage, accompagnement et assistance à domicile.",
+  "Ménage, vitres, grand nettoyage et assistance à domicile pour les particuliers à La Flèche et environ 20 km autour. Découvrez nos services et demandez un devis.",
 );
 
 const fadeUp = {
@@ -45,7 +45,7 @@ export default function ServicesPage() {
     },
     {
       title: "Transport & accompagnement",
-      desc: "Un service de proximité pour les déplacements du quotidien (accompagnement, courses, rendez-vous). Approche humaine et rassurante.",
+      desc: "Accompagnement individuel en cas d’invalidité temporaire, depuis ou vers le domicile, dans le cadre d’une offre de services à la personne.",
       img: "/optimized/transport.webp",
       href: "/services/particuliers/transport",
     },
@@ -81,8 +81,8 @@ export default function ServicesPage() {
           >
             Ménage, vitrerie, grand nettoyage et aide à domicile :{" "}
             <strong>Luméa Services</strong> accompagne les <strong>particuliers</strong> à{" "}
-            <strong>La Flèche</strong> et{" "}
-            <strong>La Suze-sur-Sarthe</strong> avec des prestations sur mesure.
+            <strong>La Flèche</strong> et dans les communes à environ 20 km autour,
+            avec des prestations sur mesure.
           </motion.p>
 
           <motion.p
@@ -159,7 +159,7 @@ export default function ServicesPage() {
 
             <p className="text-gray-600 text-center max-w-2xl">
               Ménage, vitrerie, grand nettoyage, accompagnement et assistance à domicile — à La Flèche
-              et La Suze-sur-Sarthe.
+              et dans les communes à environ 20 km autour.
             </p>
           </motion.div>
 

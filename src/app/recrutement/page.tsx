@@ -300,7 +300,7 @@ export default function RecrutementPage() {
           </h2>
           <p className="mt-4 text-gray-700 max-w-2xl mx-auto">
             N’attendez plus ! Postulez en ligne ou contactez-nous pour en savoir
-            plus sur nos opportunités à La Flèche et La Suze-sur-Sarthe.
+            plus sur nos opportunités à La Flèche et dans les communes à environ 20 km autour.
           </p>
           <Link
             href="/contact"

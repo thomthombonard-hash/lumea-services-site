@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props) {
   const { commune } = await params;
   const area = localAreas.find((item) => item.slug === commune);
   if (!area) notFound();
-  return pageMetadata(`/zone-intervention/${area.slug}`, `Ménage et vitres à ${area.name} | Luméa Services`, `${area.summary} Ménage à 31 € TTC/h, vitres à 34 € TTC/h, grand nettoyage sur devis. Agence à La Flèche.`, areaPhotos[area.slug].src);
+  return pageMetadata(`/zone-intervention/${area.slug}`, `Ménage et vitres à ${area.name} | Luméa Services`, area.seoDescription, areaPhotos[area.slug].src);
 }
 
 export default async function LocalAreaPage({ params }: Props) {

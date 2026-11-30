@@ -6,6 +6,7 @@ export const nearbyCommunes = [
 export const localAreas = [
   {
     slug: "bazouges-cre-sur-loir", name: "Bazouges Cré sur Loir",
+    seoDescription: "Ménage à Bazouges Cré sur Loir à 31 € TTC/h, vitres à 34 € TTC/h. Grand nettoyage sur devis. Votre agence à La Flèche.",
     summary: "Un ménage régulier ou ponctuel dans les secteurs de Bazouges-sur-le-Loir et de Cré-sur-Loir.",
     introduction: "Vous habitez à Bazouges Cré sur Loir et souhaitez déléguer une partie de l’entretien de votre maison ? Luméa Services organise vos prestations depuis son agence de La Flèche : ménage, nettoyage de vitres et grand nettoyage sur devis.",
     heading: "Une demande précise pour les deux secteurs de la commune",
@@ -20,6 +21,7 @@ export const localAreas = [
   },
   {
     slug: "clermont-creans", name: "Clermont-Créans",
+    seoDescription: "Ménage à Clermont-Créans à 31 € TTC/h, vitres à 34 € TTC/h. Grand nettoyage sur devis. Votre agence à La Flèche.",
     summary: "Des priorités définies avec vous pour l’entretien de votre logement, depuis notre agence de La Flèche.",
     introduction: "À Clermont-Créans, Luméa Services vous accompagne pour l’entretien de votre domicile. Vous échangez directement avec notre agence de La Flèche pour préparer un ménage régulier, un passage ponctuel ou un nettoyage de vitres.",
     heading: "Organiser un ménage adapté à votre quotidien",
@@ -34,6 +36,7 @@ export const localAreas = [
   },
   {
     slug: "crosmieres", name: "Crosmières",
+    seoDescription: "Ménage à Crosmières à 31 € TTC/h, vitres à 34 € TTC/h. Grand nettoyage sur devis. Votre agence à La Flèche.",
     summary: "Ménage, vitres ou remise en état : une demande adaptée à votre domicile et à votre calendrier.",
     introduction: "Vous recherchez une aide pour le ménage ou les vitres à Crosmières ? Commune voisine de La Flèche, Crosmières fait partie de notre secteur de proximité. Notre agence vous accompagne du premier échange au suivi de la prestation.",
     heading: "Choisir entre entretien courant et grand nettoyage",
