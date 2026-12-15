@@ -6,8 +6,8 @@ const path = "/services/particuliers/vitrerie";
 
 export const metadata = pageMetadata(
   path,
-  `${title} | Luméa Services`,
-  "Nettoyage de vitres à La Flèche et ses environs à 34 € TTC/h. Produits et matériel fournis, sans supplément. Fenêtres, baies et vérandas accessibles.",
+  "Nettoyage de vitres à La Flèche à 34 € TTC/h | Luméa Services",
+  "Fenêtres, baies vitrées et vérandas à La Flèche. Lavage à 34 € TTC de l’heure, produits et matériel compris. Devis gratuit selon les surfaces et les accès.",
   "/optimized/vitrepart.webp",
 );
 
@@ -18,7 +18,7 @@ export default function Page() {
       title={title}
       path={path}
       quoteService="vitrerie"
-      subtitle="Retrouvez des fenêtres lumineuses et des baies vitrées propres. Luméa Services prend en charge le nettoyage de vos vitres à La Flèche et dans les communes situées dans un rayon de 20 km, ainsi qu’à Sablé-sur-Sarthe, avec les produits et le matériel nécessaires à l’intervention."
+      subtitle="Nous nettoyons vos fenêtres, baies vitrées et vérandas à 34 € TTC de l’heure, produits et matériel compris. Pour un devis gratuit, indiquez le nombre de vitrages et les faces à laver."
       locationLine="La Flèche, ses alentours à 20 km et Sablé-sur-Sarthe, selon votre adresse"
       img="/optimized/vitrepart.webp"
       imgAlt="Nettoyage de vitres pour particuliers"
@@ -54,7 +54,7 @@ export default function Page() {
         {
           title: "Fenêtres, baies vitrées et vérandas",
           paragraphs: [
-            "Quelques fenêtres dans un appartement ou de grandes baies dans une maison ne demandent pas la même organisation. Nous adaptons le passage à la surface vitrée, aux ouvertures et aux faces à traiter.",
+            "Pour une baie coulissante, comptez les panneaux vitrés et précisez lesquels sont fixes. Par exemple, pour trois panneaux à laver des deux côtés, nous avons six faces à nettoyer. Signalez si la face extérieure donne sur un balcon, une terrasse ou le vide.",
             "Pour une véranda, précisez si votre demande concerne les parois vitrées, les ouvertures ou d’autres éléments. Une toiture vitrée n’est pas incluse automatiquement : son accès et les conditions de sécurité doivent être évalués.",
           ],
         },
@@ -103,7 +103,7 @@ export default function Page() {
         },
         {
           question: "Comment demander un devis pour des baies vitrées ou une véranda ?",
-          answer: "Indiquez le nombre de vitrages, leurs dimensions approximatives et leur accessibilité. Des photos peuvent nous aider à préparer le devis.",
+          answer: "Donnez les dimensions approximatives, le nombre de panneaux et les faces à nettoyer. Une photo d’ensemble aide à voir les parties fixes et les accès. Précisez aussi si vous souhaitez faire nettoyer les rails ou les encadrements.",
         },
       ]}
     />

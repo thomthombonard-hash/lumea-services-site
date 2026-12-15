@@ -1,13 +1,13 @@
 import { pageMetadata } from "@/lib/siteSeo";
 import ServiceTemplate from "@/components/ServiceTemplate";
 
-const title = "Grand nettoyage de maison et d’appartement à La Flèche";
+const title = "Grand nettoyage et remise en état à La Flèche";
 const path = "/services/particuliers/nettoyage";
 
 export const metadata = pageMetadata(
   path,
-  `${title} | Luméa Services`,
-  "Nettoyage approfondi de maison ou d’appartement après déménagement ou travaux à La Flèche et ses environs. Demandez un devis gratuit.",
+  "Grand nettoyage à La Flèche sur devis | Luméa Services",
+  "Ménage de déménagement ou nettoyage après travaux à La Flèche. Devis gratuit selon la surface, les pièces à nettoyer et leur état.",
   "/optimized/gros.webp",
 );
 
@@ -18,11 +18,11 @@ export default function Page() {
       title={title}
       path={path}
       quoteService="nettoyage"
-      subtitle="Un déménagement, des travaux terminés ou un logement qui a besoin d’un nettoyage approfondi ? Luméa Services prépare une intervention sur devis à La Flèche et dans les communes situées dans un rayon de 20 km, ainsi qu’à Sablé-sur-Sarthe, en fonction de l’état des lieux et des tâches à réaliser."
+      subtitle="Vous rendez les clés de votre appartement ou vous venez de terminer des travaux ? Pour un devis gratuit, précisez la surface du logement, les pièces à nettoyer et la date souhaitée."
       locationLine="La Flèche, ses alentours à 20 km et Sablé-sur-Sarthe, selon votre adresse"
       img="/optimized/gros.webp"
       imgAlt="Grand nettoyage et remise en état"
-      introduction="Un grand nettoyage demande de définir précisément le travail à effectuer. Nous établissons avec vous la liste des pièces, des surfaces et des équipements concernés ; seules les tâches retenues au devis sont incluses."
+      introduction="Pour un état des lieux, vous pouvez nous confier les placards vides, les sanitaires et les sols. Après des travaux, la priorité peut être la poussière sur les plinthes, les portes et les surfaces accessibles. Nous détaillons les tâches retenues dans votre devis."
       bullets={[
         "Retrait des toiles d’araignées et dépoussiérage des surfaces accessibles",
         "Aspiration et lavage des sols selon leurs revêtements",
@@ -53,14 +53,14 @@ export default function Page() {
       taxNote="L’éligibilité dépend de la nature des tâches et de la situation du logement. Une remise en état spécialisée de chantier ou une intervention commandée par un bailleur pour un bien donné en location ne bénéficie pas automatiquement des avantages des services à la personne. Nous précisons le cadre de votre demande au devis."
       sections={[
         {
-          title: "Avant ou après un déménagement",
+          title: "Ménage de déménagement avant la remise des clés",
           paragraphs: [
             "Vous quittez votre logement ou vous préparez votre installation ? Nous pouvons chiffrer le nettoyage d’une maison ou d’un appartement, en précisant ce qui doit être vidé ou dégagé avant le passage.",
             "Pour une préparation d’état des lieux, indiquez la date de remise des clés et les points à traiter : cuisine, sanitaires, sols, placards ou vitres. L’intervention porte sur les tâches convenues ; elle ne remplace pas les réparations ou travaux nécessaires.",
           ],
         },
         {
-          title: "Après des travaux ou une longue absence",
+          title: "Nettoyage après travaux dans une maison ou un appartement",
           paragraphs: [
             "Les travaux terminés peuvent laisser des poussières sur les sols, les meubles et les surfaces accessibles. Décrivez la nature du chantier et les résidus présents afin que nous évaluions la prestation adaptée.",
             "Les gravats, déchets de chantier, produits dangereux ou situations nécessitant un traitement spécialisé doivent être signalés. Leur prise en charge n’est pas incluse automatiquement dans un nettoyage de logement et dépend du périmètre accepté au devis.",

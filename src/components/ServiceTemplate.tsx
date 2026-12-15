@@ -4,9 +4,9 @@ import Link from "next/link";
 import * as motion from "framer-motion/client";
 import JsonLd from "@/components/JsonLd";
 import { homeQuoteServices } from "@/lib/homeQuoteServices";
-import { serviceBreadcrumb } from "@/lib/siteSeo";
+import { serviceBreadcrumb, serviceStructuredData } from "@/lib/siteSeo";
 
-const fadeUp = {
+const revealOnScroll = {
   initial: { opacity: 0, y: 18 },
   whileInView: { opacity: 1, y: 0 },
   viewport: { once: true, amount: 0.2 },
@@ -50,11 +50,14 @@ export default function ServiceTemplate({
   pricing,
   taxNote,
 }: Props) {
+  // Les pages de devis doivent rester lisibles avant le chargement du JavaScript.
+  const fadeUp = quoteService ? { initial: false as const } : revealOnScroll;
   const quoteHref = quoteService ? `/contact?service=${quoteService}#prenom` : "/contact#prenom";
 
   return (
     <main className="site-page">
       <JsonLd data={serviceBreadcrumb(path, title)} />
+      {quoteService && <JsonLd data={serviceStructuredData(path, title, subtitle, img)} />}
       {/* HERO */}
       <section className="site-page-hero">
         <div className="mx-auto max-w-6xl px-6">
@@ -170,7 +173,7 @@ export default function ServiceTemplate({
                 <p className="mt-2 text-sm text-gray-700 leading-relaxed">
                   Selon votre situation, les prestations réalisées à votre domicile peuvent être
                   <strong> éligibles à un crédit d’impôt de 50 %</strong> dans les limites et conditions du dispositif, encadré par
-                  l’article <strong>199 sexdecies du Code général des impôts</strong>).
+                  l’article <strong>199 sexdecies du Code général des impôts</strong>.
                 </p>
                 <p className="mt-2 text-sm text-gray-700 leading-relaxed">
                   Nous vous remettons une <strong>attestation fiscale</strong> récapitulative pour vos démarches.

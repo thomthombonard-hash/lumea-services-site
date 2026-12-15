@@ -23,6 +23,14 @@ export function pageMetadata(path: string, title: string, description: string, i
   };
 }
 
+const businessAddress = {
+  "@type": "PostalAddress",
+  streetAddress: "4 rue Fontevrault",
+  postalCode: "72200",
+  addressLocality: "La Flèche",
+  addressCountry: "FR",
+};
+
 export const homeStructuredData = {
   "@context": "https://schema.org",
   "@graph": [
@@ -43,13 +51,7 @@ export const homeStructuredData = {
       email: "bonard@lumea-services.fr",
       logo: `${siteOrigin}/brand/lumea-services-logo.jpg`,
       image: `${siteOrigin}/brand/lumea-home-hero.webp`,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "4 rue Fontevrault",
-        postalCode: "72200",
-        addressLocality: "La Flèche",
-        addressCountry: "FR",
-      },
+      address: businessAddress,
       openingHoursSpecification: [{
         "@type": "OpeningHoursSpecification",
         dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
@@ -70,5 +72,20 @@ export function serviceBreadcrumb(path: string, name: string) {
       { "@type": "ListItem", position: 2, name: "Services", item: `${siteOrigin}/services` },
       { "@type": "ListItem", position: 3, name, item: new URL(path, siteOrigin).href },
     ],
+  };
+}
+
+export function serviceStructuredData(path: string, name: string, description: string, image: string) {
+  const url = new URL(path, siteOrigin).href;
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${url}#service`,
+    url,
+    name,
+    description,
+    image: new URL(image, siteOrigin).href,
+    provider: { "@type": "LocalBusiness", "@id": businessId, name: siteName, url: siteOrigin, address: businessAddress },
+    areaServed: servedCommunes.map((city) => ({ "@type": "City", name: city })),
   };
 }
