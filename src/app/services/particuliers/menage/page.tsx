@@ -6,8 +6,8 @@ const path = "/services/particuliers/menage";
 
 export const metadata = pageMetadata(
   path,
-  `${title} | Luméa Services`,
-  "Ménage à domicile à La Flèche et ses environs : entretien régulier ou ponctuel à 31 € TTC/h, sans supplément. Devis gratuit et avance immédiate sous conditions.",
+  "Femme de ménage à La Flèche à 31 € TTC/h | Luméa Services",
+  "Ménage régulier ou ponctuel à La Flèche. Deux heures coûtent 62 € TTC. Vous fournissez les produits et le matériel. Devis gratuit auprès de notre agence.",
   "/optimized/ménage.webp",
 );
 
@@ -18,7 +18,7 @@ export default function Page() {
       title={title}
       path={path}
       quoteService="menage"
-      subtitle="Une maison entretenue, du temps pour vous. Luméa Services organise votre ménage régulier ou ponctuel à La Flèche et dans les communes situées dans un rayon de 20 km, ainsi qu’à Sablé-sur-Sarthe, avec un interlocuteur à l’agence pour suivre vos prestations."
+      subtitle="Vous cherchez une femme de ménage à La Flèche ? Comptez 31 € TTC de l’heure, soit 62 € TTC pour deux heures. Vous fournissez les produits et le matériel. Notre agence organise les passages selon vos priorités."
       locationLine="La Flèche, ses alentours à 20 km et Sablé-sur-Sarthe, selon votre adresse"
       img="/optimized/ménage.webp"
       imgAlt="Ménage à domicile à La Flèche"
@@ -54,7 +54,7 @@ export default function Page() {
         {
           title: "Un entretien régulier à votre rythme",
           paragraphs: [
-            "Un passage hebdomadaire ou une autre fréquence convenue permet de répartir les tâches et de garder un logement agréable au quotidien. Nous vous aidons à définir une durée cohérente avec la surface, les pièces utilisées et vos attentes.",
+            "Pour deux heures par semaine, vous pouvez par exemple donner la priorité à la cuisine et à la salle de bain, puis alterner entre les chambres et le séjour. Nous vérifions avec vous ce qui tient dans le créneau selon la taille de votre logement.",
             "Pour les interventions régulières, nous recueillons vos habitudes et consignes : surfaces fragiles, produits à utiliser, pièces prioritaires ou présence d’animaux. Ces informations servent à préparer les passages et à faciliter le suivi.",
           ],
         },
@@ -81,6 +81,10 @@ export default function Page() {
         },
       ]}
       questions={[
+        {
+          question: "Quel budget prévoir pour deux heures de ménage par semaine ?",
+          answer: "À 31 € TTC de l’heure, un passage de deux heures coûte 62 € TTC. Comptez 248 € TTC pour quatre passages ou 310 € TTC pour cinq, avant tout avantage fiscal.",
+        },
         {
           question: "Puis-je réserver un seul passage de ménage ?",
           answer: "Oui. Un passage ponctuel est possible selon les disponibilités. Décrivez les pièces et les tâches à prévoir afin que nous vous proposions une durée adaptée.",
